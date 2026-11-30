@@ -5,9 +5,9 @@
  "note": "https://aka.doubaocdn.com/s/ZZnzLq1aW9",
  "kg": "https://aka.doubaocdn.com/s/CaM2EJ0oe2",
  "learn": "https://aka.doubaocdn.com/s/mCeR38VhPA",
- "graph": "https://aka.doubaocdn.com/s/G5kFvkvjOi",
+ "graph": "https://aka.doubaocdn.com/s/2RtCMTmCzH",
  "deep": "https://aka.doubaocdn.com/s/O9F5B1ai0x",
  "shell": "https://aka.doubaocdn.com/s/ebFMYsqaMi",
- "v": "v79-CWE后果桥（CVE349k/80.6%，KEV88.1%）",
- "t": "2026-11-30 15:31"
+ "v": "v80-图分析页404修复（token漂移）+常驻引擎",
+ "t": "2026-11-30 17:52"
 }
